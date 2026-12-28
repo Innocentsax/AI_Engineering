@@ -40,6 +40,11 @@ Learn about Google Colab and set up a Google account (if you don't already have 
 
 The colab links are in the folders for Week 3 and Week 7 - if you open up the lab for each day, you'll find a direct link to the colab.
 
+### Important Links
+1. [Outsmart: LLM model comparison](https://edwarddonner.com/outsmart/)
+2. [GPT's Tokenizer](https://developers.openai.com/api/docs/tokenizer)
+
+
 ### Monitoring API charges
 
 You can keep your API spend very low throughout this course; you can monitor spend at the dashboards: [here](https://platform.openai.com/usage) for OpenAI, [here](https://console.anthropic.com/settings/cost) for Anthropic.
