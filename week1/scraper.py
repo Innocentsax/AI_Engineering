@@ -7,6 +7,7 @@ headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36"
 }
 
+#this function fetches the contents of a website given its URL. It uses the requests library to make an HTTP GET request to the specified URL and retrieves the HTML content of the page. The BeautifulSoup library is then used to parse the HTML and extract the title and body text of the page. The function also removes any irrelevant elements such as scripts, styles, images, and input fields from the body text. Finally, it returns a string containing the title and body text, truncated to a maximum of 2,000 characters.
 def fetch_website_contents(url):
     """
     Return the title and contents of the website at the given url;
